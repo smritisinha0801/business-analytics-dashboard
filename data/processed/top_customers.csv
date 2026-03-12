@@ -1,0 +1,11 @@
+customer_id,name,region,total_spend,churned
+15.0,Pooja Singh,South,4500.0,True
+37.0,Rohan Singh,East,4030.0,False
+55.0,Neha Sharma,East,3850.0,False
+71.0,Rohan Sharma,East,3750.0,False
+243.0,Vikram Verma,East,3630.0,False
+135.0,Karan Mehta,Unknown,3600.0,False
+181.0,Priya Gupta,West,3550.0,False
+128.0,Aman Gupta,East,3550.0,False
+114.0,Vikram Singh,Unknown,3550.0,False
+258.0,Priya Singh,North,3500.0,True

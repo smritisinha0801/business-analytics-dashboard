@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_price
+1,Laptop,Electronics,1200
+2,Phone,Electronics,800
+3,Tablet,Electronics,500
+4,Headphones,Accessories,150
+5,Mouse,Accessories,50
+6,Keyboard,Accessories,80
+7,Monitor,Electronics,300
+8,Speaker,Accessories,200

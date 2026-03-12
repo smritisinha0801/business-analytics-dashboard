@@ -1,0 +1,97 @@
+body{
+font-family: Arial;
+margin:40px;
+background:#151515;
+color:white;
+}
+
+h1{
+text-align:center;
+margin-bottom:40px;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+gap:30px;
+}
+
+.chart-box{
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:30px;
+background:white;
+color:black;
+}
+
+th,td{
+padding:12px;
+border-bottom:1px solid #ddd;
+text-align:left;
+}
+
+th{
+background:#333;
+color:white;
+}
+
+input,button{
+padding:8px;
+margin:5px;
+border-radius:5px;
+border:none;
+}
+
+button{
+background:#00b894;
+color:white;
+cursor:pointer;
+}
+.filter-bar{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:15px;
+flex-wrap:wrap;
+}
+
+.filter-bar label{
+font-weight:bold;
+color:#222;
+}
+
+.filter-bar input,
+.filter-bar select{
+padding:6px 10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.filter-bar button{
+background:#00b894;
+color:white;
+border:none;
+padding:7px 14px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.filter-bar button:hover{
+background:#019875;
+}
+.chart-box canvas{
+margin-top:10px;
+}
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+gap:30px;
+margin-bottom:40px;
+}
